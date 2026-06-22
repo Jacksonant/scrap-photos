@@ -1,0 +1,28 @@
+Building candidate pool across queries...
+After "model": 477 photos pooled, 57 eligible accounts (need 1000).
+After "fashion model": 885 photos pooled, 140 eligible accounts (need 1000).
+After "female model": 1232 photos pooled, 190 eligible accounts (need 1000).
+After "male model": 1707 photos pooled, 293 eligible accounts (need 1000).
+After "portrait model": 2151 photos pooled, 354 eligible accounts (need 1000).
+After "model photoshoot": 2498 photos pooled, 398 eligible accounts (need 1000).
+After "hot girls": 2976 photos pooled, 432 eligible accounts (need 1000).
+After "beautiful girls": 3422 photos pooled, 487 eligible accounts (need 1000).
+After "beautiful woman": 3899 photos pooled, 563 eligible accounts (need 1000).
+After "pretty girl": 4353 photos pooled, 620 eligible accounts (need 1000).
+After "fashion portrait": 4785 photos pooled, 684 eligible accounts (need 1000).
+After "glamour model": 5219 photos pooled, 704 eligible accounts (need 1000).
+After "studio portrait": 5641 photos pooled, 756 eligible accounts (need 1000).
+After "woman portrait": 5979 photos pooled, 815 eligible accounts (need 1000).
+After "girl posing": 6368 photos pooled, 859 eligible accounts (need 1000).
+After "fashion photography": 6661 photos pooled, 905 eligible accounts (need 1000).
+After "elegant woman": 7119 photos pooled, 949 eligible accounts (need 1000).
+After "instagram model": 7583 photos pooled, 987 eligible accounts (need 1000).
+After "lifestyle model": 8008 photos pooled, 1052 eligible accounts (need 1000).
+After "young woman": 8408 photos pooled, 1100 eligible accounts (need 1000).
+After "attractive woman": 8821 photos pooled, 1141 eligible accounts (need 1000).
+After "model agency": 9262 photos pooled, 1161 eligible accounts (need 1000).
+Reached 1161 eligible accounts — stopping pool early.
+Pool size: 9262 unique photos.
+
+Done. 1000 distinct users, 2617 total photos.
+Manifest written to manifest.json
